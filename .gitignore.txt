@@ -1,0 +1,35 @@
+# Datasets (shared through Google Drive instead)
+car and damage car.kag/
+Car Damage Severity_rbf.folder/
+cardd-experimental_rbf.multiclass/
+for_moderate_class.multiclass/
+model1_processed/
+data3a/
+prajwal_severity_check/
+beena_severity_check/
+
+# Backups and staging folders
+Backups/
+severe_staging_temp/
+severe_backup_original/
+final_models_light/
+
+# Experiment checkpoints in the project root (only final_models/ is kept)
+/*.h5
+
+# Notebook backups and checkpoints
+damage_detection_backup.ipynb
+.ipynb_checkpoints/
+
+# Temporary and debug files
+_temp_upload.jpg
+streamlit_debug_copy.jpg
+__pycache__/
+*.pyc
+
+# Images are ignored by default, except the screenshots folder
+*.jpg
+*.jpeg
+*.JPEG
+!screenshots/
+!screenshots/*
